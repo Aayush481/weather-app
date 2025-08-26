@@ -2,7 +2,7 @@ const search = document.querySelector(".iconCon");
 const searchIcon = document.querySelector(".icon");
 const input = document.querySelector(".inpTag");
 const iconElement = document.querySelector(".wheatherIcon");
-const apiKey = "7b55663bcb763ae78023a629938120d8";
+const apiKey = "your api key here"; // Replace with your OpenWeatherMap API key
 
 
 
