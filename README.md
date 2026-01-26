@@ -26,7 +26,7 @@ A simple weather application built to gain hands-on experience with DOM manipula
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/your-username/weather-app.git
+   git clone https://github.com/Aayush481/weather-app.git
    ```
 
 2. Get your free API key** from [OpenWeatherMap](https://openweathermap.org/api).
